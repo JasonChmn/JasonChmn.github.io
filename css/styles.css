@@ -606,8 +606,47 @@ progress {
 }
 
 .img-paper {
-  max-width: 400px;
+  max-width: min(400px, 100%);
   height: auto;
+}
+
+/* Row of images with the same height: --ratio is the width/height of each image */
+.media-row {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+.media-row figure {
+  margin: 0;
+}
+.media-row img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.25rem;
+}
+.media-row figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  line-height: 1.35;
+  text-align: center;
+}
+.media-row figcaption b {
+  display: block;
+  color: #343a40;
+}
+.media-note {
+  margin-top: 1rem;
+  font-size: 0.8rem;
+}
+@media (min-width: 768px) {
+  .media-row {
+    flex-direction: row;
+  }
+  .media-row figure {
+    flex: var(--ratio) 1 0;
+    min-width: 0;
+  }
 }
 
 .img-thumbnail {

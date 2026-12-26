@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="WebcamDance is a free webcam dance game for PC, 1 to 8 players, no controller: turn a choreography video into a playable song and get every move scored." />
+        <meta name="author" content="Jason Chemin" />
+        <title>WebcamDance: free webcam dance game for PC</title>
+        <link rel="canonical" href="https://jasonchmn.github.io/webcamdance/" />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://jasonchmn.github.io/webcamdance/" />
+        <meta property="og:title" content="WebcamDance: free webcam dance game for PC" />
+        <meta property="og:description" content="A webcam dance game for 1 to 8 players, no controller: turn a choreography video into a playable song and get every move scored." />
+        <meta property="og:image" content="https://jasonchmn.github.io/webcamdance/interface_4_players.png" />
+        <meta property="og:image:width" content="1600" />
+        <meta property="og:image:height" content="900" />
+        <meta property="og:image:alt" content="WebcamDance with four players, each with their own window, score and combo" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <link rel="icon" type="image/x-icon" href="../assets/img/favicon.ico" />
+        <!-- Font Awesome icons (free version)-->
+        <script src="https://use.fontawesome.com/releases/v6.1.0/js/all.js" crossorigin="anonymous"></script>
+        <!-- Google fonts-->
+        <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="../css/styles.css" rel="stylesheet" />
+    </head>
+    <body id="page-top">
+        <!-- Navigation-->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
+            <a class="navbar-brand" href="../#about">
+                <span class="d-block d-lg-none">Jason Chemin</span>
+                <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="../assets/img/profile.jpg" alt="Jason Chemin" /></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#game">The game</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#how-it-works">How it works</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#game-modes">Game modes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="../#publications">Back to resume</a></li>
+                </ul>
+            </div>
+        </nav>
+        <!-- Page Content-->
+        <div class="container-fluid p-0">
+            <!-- The game-->
+            <section class="resume-section" id="game">
+                <div class="resume-section-content">
+                    <h1 class="mb-0">WebcamDance</h1>
+                    <div class="subheading mb-4">Free webcam dance game for PC</div>
+                    <p class="lead mb-4">
+                        Dance in front of your webcam, copy the dancer on screen, and the game scores every move.
+                        <br>1 to 8 players, no controller or sensor.
+                    </p>
+                    <img class="img-fluid" src="demo.gif" width="678" height="360" alt="WebcamDance gameplay: the dancer to copy on the left, the player with their tracked skeleton and move ratings on the right" />
+                    <p class="media-note mt-2 mb-0">Gameplay from WebcamDance, the game I developed. The dancer on the left comes from a stock video, by <a href="https://www.pexels.com/video/woman-dancing-on-the-sidewalk-8929211/">RDNE Stock project (Pexels)</a>.</p>
+                    <p class="mt-4 mb-0">
+                        <a class="btn btn-primary" href="https://github.com/JasonChmn/DanceCam"><i class="fab fa-github"></i> Get it on GitHub</a>
+                    </p>
+                </div>
+            </section>
+            <hr class="m-0" />
+            <!-- How it works-->
+            <section class="resume-section" id="how-it-works">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">How it works</h2>
+                    <div class="subheading mb-3">1. Before the game: extract the dancers</div>
+                    <p>You import a choreography video. YOLO-pose extracts the skeletons of the dancers to follow, the "coaches" (1 to 4), frame by frame, and each coach keeps the same identity through the whole song. No videos are provided with the project: you import your own.</p>
+                    <div class="subheading mb-3">2. In game: track the players</div>
+                    <p>YOLO-pose also runs in real time on the webcam. Each player gets an ID (P1, P2...) and keeps it even when players swap places: a custom tracker matches detections to players (Hungarian algorithm) using outfit colours and a Kalman filter on their motion.</p>
+                    <div class="subheading mb-3">3. Assign a coach and score</div>
+                    <p>Each player is assigned to a coach according to their position, from left to right. Their limb orientations are compared to the coach's, with some timing tolerance, and every move is judged from PERFECT to MISS.</p>
+                    <div class="subheading mb-3">What you need</div>
+                    <p>
+                        A PC and a webcam. An NVIDIA graphics card is recommended: without one, the game runs on the CPU with lower detection quality and slow imports.
+                        <br>Developed and tested on Linux. A Windows installer is provided, with tests on Windows still to come.
+                        <br>Built with Python, PyTorch, OpenCV and pygame. Installation steps are in the <a href="https://github.com/JasonChmn/DanceCam#readme">README</a>.
+                    </p>
+                </div>
+            </section>
+            <hr class="m-0" />
+            <!-- Game modes-->
+            <section class="resume-section" id="game-modes">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">Game modes</h2>
+                    <div class="media-row">
+                        <figure style="--ratio: 1.778">
+                            <a href="interface_4_players.png"><img src="interface_4_players.png" width="1600" height="900" loading="lazy" alt="Four players, each with their own window, score and combo"/></a>
+                            <figcaption><b>1 to 4 players: competition</b>Each player has their own window, score and combo.</figcaption>
+                        </figure>
+                        <figure style="--ratio: 1.778">
+                            <a href="interface_group.png"><img src="interface_group.png" width="1600" height="900" loading="lazy" alt="Six players in team mode with a shared score"/></a>
+                            <figcaption><b>5 to 8 players: cooperation</b>One shared team score. Tested with up to 6 players so far.</figcaption>
+                        </figure>
+                    </div>
+                    <p class="media-note">Players are demo mannequins in these two screenshots; in the game, you see yourselves through the webcam.</p>
+                    <p><a href="../#publications">Back to Jason Chemin's resume</a></p>
+                </div>
+            </section>
+        </div>
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="../js/scripts.js"></script>
+    </body>
+</html>

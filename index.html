@@ -3,9 +3,16 @@
     <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="" />
-        <meta name="author" content="" />
-        <title>Resume - Jason Chemin</title>
+        <meta name="description" content="Jason Chemin, robotics and AI engineer with a PhD in reinforcement learning: experience, publications and projects in robot control and navigation." />
+        <meta name="author" content="Jason Chemin" />
+        <title>Jason Chemin - AI &amp; Robotics Expert, PhD in Reinforcement Learning</title>
+        <link rel="canonical" href="https://jasonchmn.github.io/" />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://jasonchmn.github.io/" />
+        <meta property="og:title" content="Jason Chemin - AI &amp; Robotics Expert, PhD in Reinforcement Learning" />
+        <meta property="og:description" content="Robotics and AI engineer with a PhD in reinforcement learning: experience, publications and projects in robot control and navigation." />
+        <meta property="og:image" content="https://jasonchmn.github.io/assets/img/profile.jpg" />
+        <meta property="og:image:alt" content="Portrait of Jason Chemin" />
         <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
         <!-- Font Awesome icons (free version)-->
         <script src="https://use.fontawesome.com/releases/v6.1.0/js/all.js" crossorigin="anonymous"></script>
@@ -69,7 +76,8 @@
 									<div class="subheading mb-3">Epitech National Direction, Paris, France</div>
 									<p><b>Go-to expert</b> for AI and robotics across the organization: technical advice to pedagogical and management teams, project reviews, partnerships with industry and research labs, events and seminars.
 										<br><b>AI curriculum:</b> redesigned most AI projects of the curriculum, deployed across 15 campuses in France and abroad.
-										<br><b>Robotics track:</b> launched it from scratch, with a manipulation module on the SO-101 arm (ROS2, MuJoCo, LeRobot) and a custom wheeled mobile robot in design.</p>
+										<br><b>Robotics track:</b> launched it from scratch, with a manipulation module on the SO-101 arm (ROS2, MuJoCo, LeRobot) and a custom wheeled mobile robot in design.
+										<br><b>Repositories:</b> <a href="https://github.com/JasonChmn/content-lerobot-bras-students">SO-ARM101 pick &amp; place</a>, <a href="https://github.com/JasonChmn/Robocar_ROS2">Robocar ROS 2</a>.</p>
                         </div>
                         <div class="flex-shrink-0"><span class="text-primary">June 2026 - Now</span></div>
                     </div>
@@ -255,6 +263,68 @@
                     </div>
 			
 <h2 class="mb-5">Projects</h2>
+					<div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                        <div class="flex-grow-1">
+                            <h3 class="mb-0">WebcamDance</h3>
+                            <div class="subheading mb-3">Personal project</div>
+							<p>
+								A webcam dance game for 1 to 8 players, with no controller. Any choreography video can become a playable song:
+								moves are tracked in real time (YOLO-pose on GPU) and compared to the dancer's.
+								Competition up to 4 players, cooperation from 5.
+								<br>Python, PyTorch, OpenCV, pygame.
+							</p>
+							<div class="media-row">
+								<figure style="--ratio: 1.883">
+									<a href="webcamdance/"><img src="webcamdance/demo.gif" width="678" height="360" loading="lazy" alt="WebcamDance gameplay: the dancer to copy on the left, the player with their tracked skeleton and move ratings on the right"/></a>
+									<figcaption><b>In game</b>The dancer to copy, and the player</figcaption>
+								</figure>
+								<figure style="--ratio: 1.778">
+									<a href="webcamdance/#game-modes"><img src="webcamdance/interface_4_players.png" width="1600" height="900" loading="lazy" alt="Four players, each with their own window, score and combo"/></a>
+									<figcaption><b>1 to 4 players</b>Competition</figcaption>
+								</figure>
+								<figure style="--ratio: 1.778">
+									<a href="webcamdance/#game-modes"><img src="webcamdance/interface_group.png" width="1600" height="900" loading="lazy" alt="Six players in team mode with a shared score"/></a>
+									<figcaption><b>5 to 8 players</b>Cooperation</figcaption>
+								</figure>
+							</div>
+							<p class="media-note">
+								Gameplay from WebcamDance, the game I developed. The dancer comes from a stock video, by <a href="https://www.pexels.com/video/woman-dancing-on-the-sidewalk-8929211/">RDNE Stock project (Pexels)</a>.
+								Players in the two screenshots are demo mannequins.
+							</p>
+							<p>
+								<a href="webcamdance/">Game page</a>
+								<br><a href="https://github.com/JasonChmn/DanceCam">Github Link</a>
+							</p>
+                        </div>
+                    </div>
+					<div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                        <div class="flex-grow-1">
+                            <h3 class="mb-0">SO-ARM101 pick &amp; place</h3>
+                            <div class="subheading mb-3">Epitech, team project</div>
+							<p>
+								Project material for 5th-year students, built with several contributors: simulation, inverse kinematics, perception
+								and pick &amp; place on the SO-101 arm, in simulation or on the real robot.
+								<br>ROS 2 Jazzy, MuJoCo, LeRobot, Pixi.
+							</p>
+							<p>
+								<a href="https://github.com/JasonChmn/content-lerobot-bras-students">Github Link</a>
+							</p>
+                        </div>
+                    </div>
+					<div class="d-flex flex-column flex-md-row justify-content-between mb-5">
+                        <div class="flex-grow-1">
+                            <h3 class="mb-0">Robocar ROS 2</h3>
+                            <div class="subheading mb-3">Epitech, Robocar user group</div>
+							<p>
+								A 1/10 scale autonomous car that provides driving (VESC), LiDAR, cameras, odometry and a safety chain;
+								students write the driving node. Topics and frames follow F1TENTH conventions.
+								<br>ROS 2 Jazzy, Docker, Jetson Nano.
+							</p>
+							<p>
+								<a href="https://github.com/JasonChmn/Robocar_ROS2">Github Link</a>
+							</p>
+                        </div>
+                    </div>
 					<div class="d-flex flex-column flex-md-row justify-content-between mb-5">
                         <div class="flex-grow-1">
                             <h3 class="mb-0">Robots-RL: an environment with pyBullet to learn a whole-body controller for Talos and Solo robots.</h3>
